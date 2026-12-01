@@ -2,10 +2,10 @@
 schema_version: 1
 
 context:
-  version: "0.9.0b2"
-  jupyterlab_min: "4.7.0b2"
+  version: "0.9.0b3"
+  jupyterlab_min: "4.7.0b3"
   jupyterlab_max: "4.8.0"
-  notebook_min: "7.7.0b2"
+  notebook_min: "7.7.0b3"
   notebook_max: "7.8.0"
   python_check_max: "3.15"
 
@@ -15,7 +15,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
-  sha256: 4b1456274c87a3cf7810d5ed1ce840410b3734895e089d6d2f146e253e151fdf
+  sha256: 1454c5eaf18e2659373ffff1b0c9e20c6188080dc5ab1e92f36ed0aeb7f91083
 
 build:
   number: 0
