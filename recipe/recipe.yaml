@@ -255,6 +255,7 @@ about:
 extra:
   feedstock-name: jupyterlite-core
   recipe-maintainers:
+    - krassowski
     - bollwyvl
     - jtpio
     - martinRenou
