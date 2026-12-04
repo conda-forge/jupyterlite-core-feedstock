@@ -259,6 +259,7 @@ outputs:
             - ${{ python_check_max }}.*
       - requirements:
           run:
+            - pip
             - pytest-console-scripts >=1.4.0
             - pytest-cov >=7
             - python ${{ python_min }}.*
