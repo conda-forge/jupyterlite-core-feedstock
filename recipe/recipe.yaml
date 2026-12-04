@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.7"
+  version: "0.8.8"
   jupyterlab_min: "4.6.5"
   jupyterlab_max: "4.7.0"
   notebook_min: "7.6.4"
@@ -16,7 +16,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
-  sha256: 22ff5f082d02d4ce8603872833c5a158e2fa6428e56606829c6f03e56acdbc4b
+  sha256: bcb8e91e6572079ae204e2bda21de0f355dbcfaafe6f554cbfb51a3b8e8d1c24
 
 build:
   number: 0
