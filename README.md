@@ -295,5 +295,6 @@ Feedstock Maintainers
 
 * [@bollwyvl](https://github.com/bollwyvl/)
 * [@jtpio](https://github.com/jtpio/)
+* [@krassowski](https://github.com/krassowski/)
 * [@martinRenou](https://github.com/martinRenou/)
 

@@ -2,11 +2,11 @@
 schema_version: 1
 
 context:
-  version: "0.8.8"
-  jupyterlab_min: "4.6.7"
-  jupyterlab_max: "4.7.0"
-  notebook_min: "7.6.6"
-  notebook_max: "7.7.0"
+  version: "0.9.0"
+  jupyterlab_min: "4.7.0"
+  jupyterlab_max: "4.8.0"
+  notebook_min: "7.7.0"
+  notebook_max: "7.8.0"
   python_check_max: "3.15"
   summary: Tools for building JupyterLite sites
 
@@ -15,8 +15,8 @@ recipe:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
-  sha256: bcb8e91e6572079ae204e2bda21de0f355dbcfaafe6f554cbfb51a3b8e8d1c24
+  url: https://files.pythonhosted.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
+  sha256: db8afe953bda3eab91e86f0ed532f89d226bec9cf080371d6fef5edb78c6ab0e
 
 build:
   number: 0
@@ -60,7 +60,6 @@ outputs:
         script:
           - jupyter-lite --help
     about:
-      summary: ${{ summary }}
       license_file:
         - LICENSE
         - third-party-licenses.json
@@ -180,7 +179,6 @@ outputs:
           - jupyter lite --help
     about:
       summary: ${{ summary }} (with [serve])
-      license: BSD-3-Clause
 
   - package:
       name: jupyterlite-core-with-check
@@ -227,6 +225,7 @@ outputs:
             - ${{ python_check_max }}.*
       - requirements:
           run:
+            - pip
             - pytest-console-scripts >=1.4.0
             - pytest-cov >=7
             - python ${{ python_min }}.*
