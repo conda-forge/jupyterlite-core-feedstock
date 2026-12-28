@@ -7,88 +7,104 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/jupyterlite-cor
 About jupyterlite-core
 ----------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
 Summary: Tools for building JupyterLite sites
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-all
 -------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with all)
+Summary: Tools for building JupyterLite sites (with [all])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-check
 ---------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with check)
+Summary: Tools for building JupyterLite sites (with [check])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-contents
 ------------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with contents)
+Summary: Tools for building JupyterLite sites (with [contents])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-lab
 -------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with jupyterlab)
+Summary: Tools for building JupyterLite sites (with [lab])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-libarchive
 --------------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with libarchive)
+Summary: Tools for building JupyterLite sites (with [libarchive])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-serve
 ---------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with serve)
+Summary: Tools for building JupyterLite sites (with [serve])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
 About jupyterlite-core-with-translation
 ---------------------------------------
 
-Home: https://github.com/jupyterlite/jupyterlite
+Home: https://pypi.org/project/jupyterlite-core
 
 Package license: BSD-3-Clause
 
-Summary: Tools for building JupyterLite sites (with translation)
+Summary: Tools for building JupyterLite sites (with [translation])
+
+Development: https://github.com/jupyterlite/jupyterlite
 
 Documentation: https://jupyterlite.readthedocs.io/
 
@@ -123,10 +139,10 @@ Current release info
 Installing jupyterlite-core
 ===========================
 
-Installing `jupyterlite-core` from the `conda-forge/label/jupyterlite_core_alpha` channel can be achieved by adding `conda-forge/label/jupyterlite_core_alpha` to your channels with:
+Installing `jupyterlite-core` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
 
 ```
-conda config --add channels conda-forge/label/jupyterlite_core_alpha
+conda config --add channels conda-forge
 conda config --set channel_priority strict
 ```
 
@@ -172,7 +188,7 @@ It is possible to list all of the versions of `jupyterlite-core` available on yo
 <summary>With conda</summary>
 
 ```
-conda search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+conda search jupyterlite-core --channel conda-forge
 ```
 
 </details>
@@ -181,7 +197,7 @@ conda search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 <summary>With mamba</summary>
 
 ```
-mamba search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+mamba search jupyterlite-core --channel conda-forge
 ```
 
 </details>
@@ -190,7 +206,7 @@ mamba search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 <summary>With pixi</summary>
 
 ```
-pixi search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+pixi search jupyterlite-core --channel conda-forge
 ```
 
 </details>
@@ -200,16 +216,17 @@ pixi search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+mamba repoquery search jupyterlite-core --channel conda-forge
 
 # List packages depending on `jupyterlite-core`:
-mamba repoquery whoneeds jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+mamba repoquery whoneeds jupyterlite-core --channel conda-forge
 
 # List dependencies of `jupyterlite-core`:
-mamba repoquery depends jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
+mamba repoquery depends jupyterlite-core --channel conda-forge
 ```
 
 </details>
+
 
 
 About conda-forge
@@ -226,9 +243,7 @@ for each of the installable packages. Such a repository is known as a *feedstock
 A feedstock is made up of a conda recipe (the instructions on what and how to build
 the package) and the necessary configurations for automatic building using freely
 available continuous integration services. Thanks to the awesome service provided by
-[Azure](https://azure.microsoft.com/en-us/services/devops/), [GitHub](https://github.com/),
-[CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
-[Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
+[Azure](https://azure.microsoft.com/en-us/services/devops/) and [GitHub](https://github.com/)
 it is possible to build and upload installable packages to the
 [conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
@@ -280,5 +295,6 @@ Feedstock Maintainers
 
 * [@bollwyvl](https://github.com/bollwyvl/)
 * [@jtpio](https://github.com/jtpio/)
+* [@krassowski](https://github.com/krassowski/)
 * [@martinRenou](https://github.com/martinRenou/)
 

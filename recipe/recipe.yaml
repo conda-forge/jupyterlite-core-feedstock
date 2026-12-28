@@ -2,12 +2,13 @@
 schema_version: 1
 
 context:
-  version: "0.9.0a2"
-  jupyterlab_min: "4.7.0a2"
+  version: "0.10.0a1"
+  jupyterlab_min: "4.7.0"
   jupyterlab_max: "4.8.0"
-  notebook_min: "7.7.0a2"
+  notebook_min: "7.7.0"
   notebook_max: "7.8.0"
-  python_check_max: "3.14"
+  python_check_max: "3.15"
+  summary: Tools for building JupyterLite sites
 
 recipe:
   name: jupyterlite-core-split
@@ -15,7 +16,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
-  sha256: 48070a52831f15f925e57e03a969ad5255a76aa22669f529b654241d1001045f
+  sha256: 3e914e76f784adf5cd49de7000dd9f72ce30158e6e136c5a8644402c52487e3c
 
 build:
   number: 0
@@ -44,8 +45,6 @@ outputs:
     tests:
       - package_contents:
           strict: true
-          files:
-            -
           site_packages:
             - jupyterlite_core/**
             - jupyterlite_core-${{ version }}.dist-info/**
@@ -61,13 +60,9 @@ outputs:
         script:
           - jupyter-lite --help
     about:
-      summary: Tools for building JupyterLite sites
-      license: BSD-3-Clause
       license_file:
         - LICENSE
         - third-party-licenses.json
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
 
   - package:
       name: jupyterlite-core-with-libarchive
@@ -90,12 +85,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with libarchive)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [libarchive])
 
   - package:
       name: jupyterlite-core-with-lab
@@ -119,12 +109,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with jupyterlab)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [lab])
 
   - package:
       name: jupyterlite-core-with-contents
@@ -147,12 +132,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with contents)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [contents])
 
   - package:
       name: jupyterlite-core-with-translation
@@ -175,12 +155,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with translation)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [translation])
 
   - package:
       name: jupyterlite-core-with-serve
@@ -203,13 +178,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with serve)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
-
+      summary: ${{ summary }} (with [serve])
 
   - package:
       name: jupyterlite-core-with-check
@@ -232,12 +201,7 @@ outputs:
         script:
           - jupyter lite --help
     about:
-      summary: Tools for building JupyterLite sites (with check)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [check])
 
   - package:
       name: jupyterlite-core-with-all
@@ -261,6 +225,7 @@ outputs:
             - ${{ python_check_max }}.*
       - requirements:
           run:
+            - pip
             - pytest-console-scripts >=1.4.0
             - pytest-cov >=7
             - python ${{ python_min }}.*
@@ -276,23 +241,20 @@ outputs:
             - echo "tool.coverage.run.patch = ['subprocess']" > pyproject.toml
             - pytest -vv --tb=long --color=yes --pyargs jupyterlite_core --script-launch-mode=subprocess --cov=jupyterlite_core --cov-report=term-missing:skip-covered --no-cov-on-fail --cov-fail-under=93
     about:
-      summary: Tools for building JupyterLite sites (with all)
-      license: BSD-3-Clause
-      license_file:
-        - LICENSE
-      homepage: https://github.com/jupyterlite/jupyterlite
-      documentation: https://jupyterlite.readthedocs.io
+      summary: ${{ summary }} (with [all])
 
 about:
-  summary: Tools for building JupyterLite sites
+  summary: ${{ summary }}
   license: BSD-3-Clause
   license_file: LICENSE
-  homepage: https://github.com/jupyterlite/jupyterlite
+  homepage: https://pypi.org/project/jupyterlite-core
+  repository: https://github.com/jupyterlite/jupyterlite
   documentation: https://jupyterlite.readthedocs.io
 
 extra:
   feedstock-name: jupyterlite-core
   recipe-maintainers:
+    - krassowski
     - bollwyvl
     - jtpio
     - martinRenou
