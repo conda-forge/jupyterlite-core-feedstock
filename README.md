@@ -139,10 +139,10 @@ Current release info
 Installing jupyterlite-core
 ===========================
 
-Installing `jupyterlite-core` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
+Installing `jupyterlite-core` from the `conda-forge/label/jupyterlite_core_alpha` channel can be achieved by adding `conda-forge/label/jupyterlite_core_alpha` to your channels with:
 
 ```
-conda config --add channels conda-forge
+conda config --add channels conda-forge/label/jupyterlite_core_alpha
 conda config --set channel_priority strict
 ```
 
@@ -188,7 +188,7 @@ It is possible to list all of the versions of `jupyterlite-core` available on yo
 <summary>With conda</summary>
 
 ```
-conda search jupyterlite-core --channel conda-forge
+conda search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 ```
 
 </details>
@@ -197,7 +197,7 @@ conda search jupyterlite-core --channel conda-forge
 <summary>With mamba</summary>
 
 ```
-mamba search jupyterlite-core --channel conda-forge
+mamba search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 ```
 
 </details>
@@ -206,7 +206,7 @@ mamba search jupyterlite-core --channel conda-forge
 <summary>With pixi</summary>
 
 ```
-pixi search jupyterlite-core --channel conda-forge
+pixi search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 ```
 
 </details>
@@ -216,13 +216,13 @@ pixi search jupyterlite-core --channel conda-forge
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search jupyterlite-core --channel conda-forge
+mamba repoquery search jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 
 # List packages depending on `jupyterlite-core`:
-mamba repoquery whoneeds jupyterlite-core --channel conda-forge
+mamba repoquery whoneeds jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 
 # List dependencies of `jupyterlite-core`:
-mamba repoquery depends jupyterlite-core --channel conda-forge
+mamba repoquery depends jupyterlite-core --channel conda-forge/label/jupyterlite_core_alpha
 ```
 
 </details>
